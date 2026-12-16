@@ -1,0 +1,73 @@
+ 1.
+// function biggestNum(m,n){
+//     if(m===n){return 0}
+//     else if (m>n){return (`${m} is the biggest`)}
+//     else {return (`${n} is the biggest`)}
+// } 
+// console.log(biggestNum(5,5))
+
+// 2.
+// function sum(a,b){
+//     return a+b
+// }
+// console.log(sum(1,2))
+
+// 3.
+// function sayMyName(){
+//     console.log("Giorgi Kobakhidze")
+// }
+// sayMyName()
+
+// 4.
+// function fullName(firstName,lastName){
+//     return (`${firstName} ${lastName}`)
+// }
+// console.log(fullName("GIorgi","Kobakhidze"))
+
+// 5.
+// function factorial(n){
+//     x=1
+//     for(let i=1;i<=n;i++){
+//         x*=i
+//     }
+//     return n=x
+// }
+// console.log(factorial(10))
+// function factorial(n){
+//     x=1
+//     y=1
+//     while(x<=n){
+//         y*=x
+//         x++
+//     }    
+//     return y
+// }
+// console.log(factorial(5))
+
+// 6.7.8
+
+// let student = {
+//     firstName: "Giorgi",
+//     lastName: "Kobakhidze",
+//     age: 31,
+//     scores: [4,7,5,3,2,],
+//     fullName(){
+//         return `${this.firstName} ${this.lastName}`
+//     }
+// }
+// 6.
+// console.log(`${student.fullName()} ${student.age}`)
+
+// 7.
+// function scoreTotal(){
+//     let x=0
+//     for(let i=0;i<student.scores.length;i++){
+//          x+=student.scores[i]
+//     }
+//     return x
+// }
+// console.log(scoreTotal())
+
+// 8.
+// console.log(student.fullName())
+// console.log(student.age)
